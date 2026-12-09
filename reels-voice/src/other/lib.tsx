@@ -157,7 +157,7 @@ export const PhraseCap: React.FC<{t: number; list: Phrase[]; y?: number}> = ({t,
 };
 export type Step = {start: number; end: number; parts: [string, string, string]; markAt: number; win: string; phrases: Phrase[]; cursor: WP[]; body: (t: number, lt: number) => React.ReactNode};
 
-export const StepScene: React.FC<{t: number; steps: Step[]}> = ({t, steps}) => {
+export const StepScene: React.FC<{t: number; steps: Step[]; shift?: number}> = ({t, steps, shift = 0}) => {
   const i = steps.findIndex((s) => t >= s.start && t < s.end);
   if (i < 0) return null;
   const s = steps[i];
@@ -167,8 +167,10 @@ export const StepScene: React.FC<{t: number; steps: Step[]}> = ({t, steps}) => {
       <StepHead n={i + 1} total={steps.length} parts={s.parts} markAt={s.markAt} t={t} t0={i === 0 ? -1 : s.start} />
       <div style={{opacity: a, transform: `translateY(${(1 - a) * 40}px)`}}>
         <Win title={s.win}>
-          {s.body(t, t - s.start)}
-          <Cursor t={t} wps={s.cursor} />
+          <div style={{position: 'absolute', left: 0, top: shift, width: 960, height: 716}}>
+            {s.body(t, t - s.start)}
+            <Cursor t={t} wps={s.cursor} />
+          </div>
         </Win>
       </div>
       <PhraseCap t={t} list={s.phrases} />
@@ -270,3 +272,14 @@ export const Frame: React.FC<{children: React.ReactNode}> = ({children}) => {
   useFonts();
   return <AbsoluteFill style={{background: '#EAF6FF'}}><Bg />{children}<Footer /></AbsoluteFill>;
 };
+
+/* ---------- Look B list row ---------- */
+export const Row: React.FC<{t: number; at: number; out?: number; y: number; label: string; n?: number | string; h?: number; fs?: number; left?: React.ReactNode; right?: React.ReactNode; accent?: string; x?: number; w?: number; tone?: 'plain' | 'good' | 'bad'}> = ({t, at, out, y, label, n, h = 112, fs = 40, left, right, accent = BLUE, x = 0, w = 960, tone = 'plain'}) => (
+  <Pop t={t} at={at} out={out} x={x} y={y} w={w} h={h} origin="0% 50%">
+    <Card style={{height: h, display: 'flex', alignItems: 'center', padding: '0 30px', gap: 26, border: tone === 'good' ? `4px solid ${GREEN}` : tone === 'bad' ? `4px solid ${RED}` : '4px solid transparent'}}>
+      {left ?? (n !== undefined && <div style={{width: h * 0.62, height: h * 0.62, borderRadius: h, background: accent, color: '#fff', fontFamily: POP, fontWeight: 800, fontSize: h * 0.34, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}>{n}</div>)}
+      <div style={{fontFamily: POP, fontWeight: 800, fontSize: fs, color: INK, lineHeight: 1.1}}>{label}</div>
+      <div style={{marginLeft: 'auto', display: 'flex', gap: 12, alignItems: 'center'}}>{right}</div>
+    </Card>
+  </Pop>
+);

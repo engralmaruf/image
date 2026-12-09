@@ -54,10 +54,11 @@ export const steps: Step[] = [
      </>
    )},
   {start: 9.0, end: 14.7, parts: ['Very ', 'beginner friendly', ''], markAt: 9.3, win: 'first-agent',
-   phrases: [{text: 'Beginner friendly', hi: 'Beginner', s: 9.05, e: 11.2}, {text: 'Build your first agent', hi: 'first', s: 11.2, e: 12.4}, {text: 'Without coding knowledge', hi: 'coding', s: 12.4, e: 13.5}, {text: 'No technical knowledge', hi: 'technical', s: 13.5, e: 14.7}],
+   phrases: [{text: 'Beginner friendly', hi: 'Beginner', s: 9.05, e: 11.2}, {text: 'Build your first agent', hi: 'first', s: 11.2, e: 12.4}, {text: 'No coding knowledge', hi: 'coding', s: 12.4, e: 13.5}, {text: 'No technical knowledge', hi: 'technical', s: 13.5, e: 14.7}],
    cursor: [{t: 11.6, x: 120, y: 240}, {t: 11.85, x: 440, y: 240, click: true}, {t: 12.9, x: 330, y: 470}, {t: 13.9, x: 330, y: 580}],
    body: (t) => (
      <>
+       <Pop t={t} at={9.5} out={11.2} x={250} y={170} w={460} h={260}><Tile label="Make.com" w={460} h={260} fs={60} sub="PLACEHOLDER TILE · NOT A LOGO" /></Pop>
        <Node t={t} at={11.3} x={30} label="Trigger" sub="STEP 1" />
        <Node t={t} at={11.6} x={355} label="Agent" sub="STEP 2" />
        <Node t={t} at={11.9} x={680} label="Reply" sub="STEP 3" />
@@ -69,7 +70,7 @@ export const steps: Step[] = [
      </>
    )},
   {start: 14.7, end: 17.8, parts: ['Connect your ', 'Facebook', ' page'], markAt: 15.5, win: 'connect-page',
-   phrases: [{text: 'Connect your Facebook page', hi: 'Facebook', s: 14.75, e: 16.3}, {text: 'With one click', hi: 'one', s: 16.3, e: 17.8}],
+   phrases: [{text: 'Connect Facebook page', hi: 'Facebook', s: 14.75, e: 16.3}, {text: 'With one click', hi: 'one', s: 16.3, e: 17.8}],
    cursor: [{t: 16.3, x: 640, y: 470}, {t: 16.7, x: 690, y: 480, click: true}],
    body: (t) => {
      const done = t >= 16.7;
@@ -93,5 +94,5 @@ export const steps: Step[] = [
 ];
 export const cta: CtaProps = {start: 17.8, end: 22.455, lead: 'Need the template list?', commentAt: 19.25, kwAt: 19.55, typeS: 19.7, typeE: 20.9, subAt: 21.0, sub: "I'll send it to your inbox", keyword: 'Make Library'};
 export const R19: React.FC<{t: number}> = ({t}) => (
-  <Frame>{t < cta.start + 0.05 ? <StepScene t={t} steps={steps} /> : <CtaScene t={t} c={cta} />}</Frame>
+  <Frame>{t < cta.start + 0.05 ? <StepScene t={t} steps={steps} shift={50} /> : <CtaScene t={t} c={cta} />}</Frame>
 );
