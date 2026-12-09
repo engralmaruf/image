@@ -1,0 +1,1 @@
+{"name":"reels-ig","private":true,"scripts":{},"dependencies":{"@fontsource/anton":"^5.3.1","@fontsource/inter":"^5.3.1","@remotion/cli":"4.0.290","react":"18.3.1","react-dom":"18.3.1","remotion":"4.0.290"},"devDependencies":{"@types/react":"18.3.3","typescript":"5.5.4"}}
