@@ -1,3 +1,3 @@
 import {registerRoot} from 'remotion';
-import {Root} from './Root';
-registerRoot(Root);
+import {OtherRoot} from './other/Root2';
+registerRoot(OtherRoot);
