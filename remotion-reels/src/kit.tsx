@@ -45,10 +45,10 @@ export const Sfx: React.FC<{ at: number; name: "pop" | "tick" | "click" | "swish
     <Audio src={staticFile(`sfx/${name}.wav`)} volume={vol} />
   </Sequence>
 );
-export const Bed: React.FC<{ vol?: number }> = ({ vol = 0.1 }) => (
+export const Bed: React.FC<{ vol?: number; frames?: number }> = ({ vol = 0.1, frames = DUR }) => (
   <Audio
     src={staticFile("sfx/bed.wav")}
-    volume={(f) => vol * interpolate(f, [0, 12, DUR - 20, DUR], [0, 1, 1, 0], clamp)}
+    volume={(f) => vol * interpolate(f, [0, 12, frames - 20, frames], [0, 1, 1, 0], clamp)}
   />
 );
 
@@ -126,7 +126,7 @@ export const Dot: React.FC<{ p: Pt; r?: number; color?: string; o?: number }> = 
 export type IconName =
   | "messenger" | "whatsapp" | "gmail" | "slack" | "sheets" | "openai" | "notion" | "calendar" | "globe"
   | "claude" | "memory" | "chat" | "robot" | "telegram" | "instagram" | "facebook" | "monday" | "tag"
-  | "doc" | "mail" | "gavel" | "userplus" | "folder" | "invoice" | "scale" | "board" | "search" | "bolt" | "chip";
+  | "hubspot" | "shopify" | "webhook" | "home" | "bell" | "face" | "bottle" | "video" | "doc" | "mail" | "gavel" | "userplus" | "folder" | "invoice" | "scale" | "board" | "search" | "bolt" | "chip";
 
 export const Icon: React.FC<{ name: IconName; size: number }> = ({ name, size }) => {
   const s = { width: size, height: size, display: "block" } as const;
@@ -280,6 +280,70 @@ export const Icon: React.FC<{ name: IconName; size: number }> = ({ name, size })
           <path d="M8 28l5-12M19 28l5-12" stroke="#F62B54" strokeWidth="0" />
         </svg>
       );
+    case "hubspot":
+      return (
+        <svg viewBox={v} style={s}>
+          <circle cx="24" cy="24" r="21" fill={W} />
+          <circle cx="26" cy="27" r="7" fill="none" stroke="#FF7A59" strokeWidth="3.500" />
+          <path d="M26 20v-7M18 14l6 8M33 18l4-4M20 34l-5 5" stroke="#FF7A59" strokeWidth="3.500" strokeLinecap="round" />
+          <circle cx="26" cy="11" r="3" fill="#FF7A59" /><circle cx="15" cy="12" r="3" fill="#FF7A59" /><circle cx="38" cy="13" r="3" fill="#FF7A59" />
+        </svg>
+      );
+    case "shopify":
+      return (
+        <svg viewBox={v} style={s}>
+          <path d="M11 12h26l3 28H8z" fill="#95BF47" />
+          <path d="M17 12a7 7 0 0 1 14 0" fill="none" stroke="#5E8E3E" strokeWidth="3.500" />
+          <text x="24" y="35" textAnchor="middle" fontSize="20" fontWeight="800" fill={W} fontFamily="Poppins, Arial">S</text>
+        </svg>
+      );
+    case "webhook":
+      return (
+        <svg viewBox={v} style={s}>
+          <circle cx="16" cy="32" r="6" fill="none" stroke="#7AA2FF" strokeWidth="3.500" />
+          <circle cx="32" cy="32" r="6" fill="none" stroke="#7AA2FF" strokeWidth="3.500" />
+          <circle cx="24" cy="14" r="6" fill="none" stroke="#7AA2FF" strokeWidth="3.500" />
+          <path d="M24 20l-6 9M22 32h4M30 26l-4-6" stroke="#7AA2FF" strokeWidth="3.500" strokeLinecap="round" />
+        </svg>
+      );
+    case "home":
+      return (
+        <svg viewBox={v} style={s}>
+          <path d="M6 23L24 7l18 16" fill="none" stroke={W} strokeWidth="3.500" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M11 21v20h26V21" fill="none" stroke={W} strokeWidth="3.500" strokeLinejoin="round" />
+          <rect x="20" y="28" width="8" height="13" rx="1.500" fill={C.blue} />
+        </svg>
+      );
+    case "bell":
+      return (
+        <svg viewBox={v} style={s}>
+          <path d="M12 34V22a12 12 0 0 1 24 0v12l4 4H8z" fill="none" stroke={W} strokeWidth="3.500" strokeLinejoin="round" />
+          <path d="M20 42a4 4 0 0 0 8 0" fill="none" stroke={C.blue} strokeWidth="3.500" strokeLinecap="round" />
+        </svg>
+      );
+    case "face":
+      return (
+        <svg viewBox={v} style={s}>
+          <circle cx="24" cy="24" r="17" fill="none" stroke={W} strokeWidth="3.500" />
+          <circle cx="18" cy="21" r="2.500" fill={W} /><circle cx="30" cy="21" r="2.500" fill={W} />
+          <path d="M17 29c3 4 11 4 14 0" fill="none" stroke={C.blue} strokeWidth="3.500" strokeLinecap="round" />
+        </svg>
+      );
+    case "bottle":
+      return (
+        <svg viewBox={v} style={s}>
+          <rect x="19" y="4" width="10" height="7" rx="2" fill={C.blue} />
+          <path d="M20 11h8v5l5 5v19a3 3 0 0 1-3 3H18a3 3 0 0 1-3-3V21l5-5z" fill="none" stroke={W} strokeWidth="3.500" strokeLinejoin="round" />
+          <path d="M20 28h8" stroke={C.blue} strokeWidth="3.500" strokeLinecap="round" />
+        </svg>
+      );
+    case "video":
+      return (
+        <svg viewBox={v} style={s}>
+          <rect x="5" y="11" width="28" height="26" rx="5" fill="none" stroke={W} strokeWidth="3.500" />
+          <path d="M33 21l10-6v18l-10-6z" fill={C.blue} />
+        </svg>
+      );
     case "tag":
       return (
         <svg viewBox={v} style={s}>
@@ -424,7 +488,7 @@ export const Tile: React.FC<{
 
 export const CtaBar: React.FC<{ frame: number; word: string; kw: string; tail?: string; top: number; start?: number }> = ({ frame, word, kw, tail = "to get template", top, start = 18 }) => {
   const a = popS(frame, start);
-  const n = word.length + kw.length + tail.length;
+  const n = word.length + kw.length + tail.length + 4;
   const fs = n >= 36 ? 32 : n >= 30 ? 36 : 40;
   return (
     <div style={{ position: "absolute", left: 60, top, width: 960, height: 130, borderRadius: 65, background: "rgba(5,8,32,.85)", border: `3px solid ${C.cyan}`, boxShadow: `0 0 ${20 + 12 * Math.sin(frame / 6)}px rgba(70,198,255,.6)`, display: "flex", alignItems: "center", justifyContent: "center", gap: 20, transform: `scale(${a})`, fontFamily: FONT, fontWeight: 700, fontSize: fs, whiteSpace: "nowrap", color: C.white }}>
@@ -432,8 +496,86 @@ export const CtaBar: React.FC<{ frame: number; word: string; kw: string; tail?: 
         <svg viewBox="0 0 48 48" width="38" height="38"><path d="M8 10h32a3 3 0 0 1 3 3v18a3 3 0 0 1-3 3H24l-9 8v-8H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3z" fill="none" stroke="#fff" strokeWidth="3.500" strokeLinejoin="round" /></svg>
       </div>
       <span>
-        {word} <span style={{ color: C.cyan }}>“{kw}”</span> {tail}
+        {word} <span style={{ color: C.cyan }}>“{kw}”</span>{tail ? ` ${tail}` : ""}
       </span>
     </div>
   );
 };
+
+
+// ---------- data-transfer effects ----------
+// Little data packets with a glowing trail travelling along a path function.
+export const Packets: React.FC<{
+  at: (t: number) => Pt; f: number; start: number; end: number; n?: number; period?: number;
+  r?: number; color?: string; trail?: string; reverse?: boolean; o?: number;
+}> = ({ at, f, start, end, n = 3, period = 44, r = 6, color = C.white, trail = C.cyan, reverse = false, o = 1 }) => {
+  if (f < start || f > end) return null;
+  const fadeIO = Math.min(1, (f - start) / 8, (end - f) / 8);
+  const out: React.ReactNode[] = [];
+  for (let i = 0; i < n; i++) {
+    const ph = ((((f - start) / period - i / n) % 1) + 1) % 1;
+    for (let k = 4; k >= 0; k--) {
+      const tt = reverse ? 1 - (ph - k * 0.028) : ph - k * 0.028;
+      if (tt < 0 || tt > 1) continue;
+      const p = at(Math.min(1, Math.max(0, reverse ? 1 - (ph - k * 0.028) : tt)));
+      const sz = k === 0 ? r : r * (1 - k * 0.16);
+      out.push(
+        <rect key={`${i}-${k}`} x={p[0] - sz} y={p[1] - sz} width={sz * 2} height={sz * 2} rx={sz * 0.4}
+          fill={k === 0 ? color : trail} opacity={(k === 0 ? 1 : 0.5 - k * 0.09) * fadeIO * o}
+          transform={`rotate(45 ${p[0]} ${p[1]})`} />
+      );
+      if (k === 0) out.push(<circle key={`g${i}`} cx={p[0]} cy={p[1]} r={r * 2.6} fill={trail} opacity={0.22 * fadeIO * o} />);
+    }
+  }
+  return <>{out}</>;
+};
+
+// Ring + spark burst, e.g. when data arrives at a node.
+export const Burst: React.FC<{ x: number; y: number; f: number; t0: number; color?: string; size?: number; sparks?: number }> = ({ x, y, f, t0, color = C.cyan, size = 70, sparks = 10 }) => {
+  const a = f - t0;
+  if (a < 0 || a > 22) return null;
+  const k = a / 22;
+  return (
+    <g opacity={1 - k}>
+      <circle cx={x} cy={y} r={size * 0.35 + size * k} fill="none" stroke={color} strokeWidth={4 * (1 - k) + 1} />
+      {Array.from({ length: sparks }).map((_, i) => {
+        const ang = (i / sparks) * Math.PI * 2 + 0.3;
+        const d = size * (0.5 + 1.1 * k);
+        return <circle key={i} cx={x + Math.cos(ang) * d} cy={y + Math.sin(ang) * d} r={4 * (1 - k) + 1.5} fill={i % 2 ? C.white : color} />;
+      })}
+    </g>
+  );
+};
+
+// Firework: bigger, multi-colour burst.
+export const Firework: React.FC<{ x: number; y: number; f: number; t0: number; hue: string; size?: number }> = ({ x, y, f, t0, hue, size = 190 }) => {
+  const a = f - t0;
+  if (a < 0 || a > 34) return null;
+  const k = a / 34, e = 1 - Math.pow(1 - k, 3);
+  return (
+    <g opacity={Math.max(0, 1 - k * k)}>
+      {Array.from({ length: 22 }).map((_, i) => {
+        const ang = (i / 22) * Math.PI * 2;
+        const d = size * e * (0.7 + 0.3 * ((i * 7) % 3) / 2);
+        const px = x + Math.cos(ang) * d, py = y + Math.sin(ang) * d + 30 * k * k * 3;
+        return (
+          <g key={i}>
+            <circle cx={px} cy={py} r={5 * (1 - k) + 1.5} fill={i % 3 === 0 ? C.white : hue} />
+            <line x1={px} y1={py} x2={x + Math.cos(ang) * d * 0.82} y2={y + Math.sin(ang) * d * 0.82 + 24 * k * k * 3} stroke={hue} strokeWidth={2.5 * (1 - k)} opacity={0.6} />
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
+// Drifting background particles.
+export const Particles: React.FC<{ f: number; n?: number; top?: number; height?: number }> = ({ f, n = 34, top = 0, height = 1920 }) => (
+  <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, pointerEvents: "none" }}>
+    {Array.from({ length: n }).map((_, i) => {
+      const x = (i * 211 + Math.sin(f / 40 + i) * 26) % 1080;
+      const y = top + (height - ((f * (0.7 + (i % 5) * 0.35) + i * 97) % height));
+      return <circle key={i} cx={x} cy={y} r={1.5 + (i % 3)} fill={i % 4 === 0 ? C.cyan : C.white} opacity={0.12 + 0.16 * ((i % 5) / 5)} />;
+    })}
+  </svg>
+);

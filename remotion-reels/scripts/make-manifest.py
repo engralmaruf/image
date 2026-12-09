@@ -4,6 +4,7 @@ import csv, json, sys, os
 branch = sys.argv[1]
 here = os.path.dirname(os.path.abspath(__file__))
 src = {"01":"1744853310127656","02":"2289054481910129","03":"1815006339499056","04":"1602122711655236","05":"1672204404456335","06":"1078426644898738","07":"2227193078139160","11":"1731774654573990","21":"2145443739387236"}
+src={}
 items = json.load(open(os.path.join(here, "captions.json")))
 out = os.path.join(here, "..", "..", "reels", "manifest.csv")
 with open(out, "w", newline="", encoding="utf-8") as f:

@@ -145,3 +145,93 @@ export const AGENT_REELS: Record<string, { id: string; rank: string; reelId: str
     },
   },
 };
+
+// ---- batch 2 (ranks 33-74): data-transfer effects on (fx: true) ----
+const whatsLaw = AGENT_REELS.r05.cfg;
+AGENT_REELS.r33 = {
+  id: "r33-1763501784880142", rank: "33", reelId: "1763501784880142",
+  cfg: { ...whatsLaw, fx: true, cta: { word: "Comment", kw: "Law", tail: "" } },
+};
+AGENT_REELS.r44 = {
+  id: "r44-2364544807625652", rank: "44", reelId: "2364544807625652",
+  cfg: {
+    titleLines: [[{ t: "Real Estate Business AI Agent" }], [{ t: "Save 2000/month", c: "orange" }]],
+    titleSize: 66, n8nLogo: true, cardTop: 540, eq: true, fx: true,
+    trigger: { icon: "gmail", label: "Gmail Trigger", sub: "New Lead Inquiry" },
+    agent: { label: "AI Agent", sub: "Analyze & Recommend" },
+    tools: [
+      { icon: "home", label: "Property DB" },
+      { icon: "calendar", label: "Calendar" },
+      { icon: "tag", label: "Comp Analysis" },
+      { icon: "userplus", label: "CRM" },
+    ],
+    outs: [{ icon: "gmail", label: "Send Email", sub: "Property Listing" }],
+    cta: { word: "Comment", kw: "Email", tail: "To Get Template" },
+  },
+};
+AGENT_REELS.r46 = {
+  id: "r46-1470711354934293", rank: "46", reelId: "1470711354934293",
+  cfg: {
+    titleLines: [[{ t: "Comment " }, { t: "“Email Agent”", c: "orange" }], [{ t: "to get template" }]],
+    titleSize: 66, cardTop: 560, frames: 600, fx: true, pill: "Workflow running effect",
+    zoom: [[0, 1], [110, 1], [150, 1.28], [265, 1.28], [300, 1], [410, 1], [450, 1.28], [565, 1.28], [600, 1]],
+    swapAt: 300,
+    trigger: { icon: "gmail", label: "Gmail\nTrigger" },
+    agent: { label: "AI Agent" },
+    tools: [
+      { icon: "hubspot", label: "HubSpot" },
+      { icon: "doc", label: "Google\nDocs" },
+      { icon: "sheets", label: "Google\nSheets" },
+    ],
+    toolsB: [
+      { icon: "shopify", label: "Shopify" },
+      { icon: "webhook", label: "Webhook" },
+      { icon: "sheets", label: "Google\nSheets" },
+    ],
+    outs: [{ icon: "gmail", label: "Email\nSent / Draft" }],
+  },
+};
+AGENT_REELS.r53 = {
+  id: "r53-1649425543096513", rank: "53", reelId: "1649425543096513",
+  cfg: {
+    titleLines: [
+      [{ t: "WhatsApp", c: "green" }, { t: " Customer" }],
+      [{ t: "Support Agent" }],
+      [{ t: "for USA business", c: "orange" }],
+    ],
+    titleSize: 84, fx: true, finale: "fireworks",
+    trigger: { icon: "whatsapp", label: "WhatsApp\nTrigger" },
+    agent: { label: "AI Agent" },
+    tools: [
+      { icon: "doc", label: "FAQ &\nPolicies" },
+      { icon: "search", label: "Order\nLookup" },
+      { icon: "memory", label: "Customer\nMemory" },
+      { icon: "userplus", label: "Human\nHandoff" },
+      { icon: "board", label: "CRM\nLog" },
+    ],
+    outs: [{ icon: "whatsapp", label: "WhatsApp\nReply" }, { icon: "mail", label: "Send\nEmail" }],
+    cta: { word: "Comment", kw: "WhatsApp", tail: "" },
+  },
+};
+AGENT_REELS.r60 = {
+  id: "r60-2048162642543702", rank: "60", reelId: "2048162642543702",
+  cfg: {
+    titleLines: [[{ t: "Skin Care Business", c: "orange" }], [{ t: "WhatsApp", c: "green" }, { t: " Agent" }]],
+    titleSize: 92, cardTop: 540, fx: true, finale: "bubble",
+    trigger: { icon: "whatsapp", label: "WhatsApp\nTrigger" },
+    agent: { label: "AI Agent" },
+    tools: [
+      { icon: "face", label: "Skin\nConsult" },
+      { icon: "calendar", label: "Booking" },
+      { icon: "bottle", label: "Products" },
+      { icon: "userplus", label: "Client\nCRM" },
+      { icon: "bell", label: "Reminders" },
+    ],
+    outs: [{ icon: "whatsapp", label: "WhatsApp\nReply" }],
+    cta: { word: "Comment", kw: "WhatsApp", tail: "" },
+  },
+};
+AGENT_REELS.r66 = {
+  id: "r66-28898328863128212", rank: "66", reelId: "28898328863128212",
+  cfg: { ...AGENT_REELS.r01.cfg, fx: true, finale: "fireworks" },
+};

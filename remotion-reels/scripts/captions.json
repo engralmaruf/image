@@ -1,11 +1,248 @@
 [
- {"rank":"01","reel_id":"1744853310127656","kw":"MESSENGER","body":["Your Messenger inbox can run itself.","A customer messages your page.","The AI agent checks your inventory.","It saves the order to Google Sheets.","It emails you and alerts your sales team on Slack."],"tags":"#n8n #AIAutomation #Messenger #Chatbot #SmallBusiness"},
- {"rank":"02","reel_id":"2289054481910129","kw":"WHATSAPP","body":["Stop answering the same WhatsApp questions all day.","A customer sends a message.","The AI agent checks stock and order status.","It updates your sales sheet by itself.","You just read the result."],"tags":"#n8n #WhatsAppAutomation #AIAgent #Ecommerce #Automation"},
- {"rank":"03","reel_id":"1815006339499056","kw":null,"body":["This is what an AI marketing system for a law firm looks like.","One orchestrator, one knowledge layer, seven departments.","Lead generation, support, content, missed call recovery, follow-up, reviews and documents.","You stay in control of what interrupts the loop."],"tags":"#AIAutomation #LawFirm #Marketing #n8n #Make"},
- {"rank":"04","reel_id":"1602122711655236","kw":"Email Agent","body":["Your inbox does not need you every minute.","A new email arrives in Gmail.","The AI agent reads and analyzes it.","It uses OpenAI, Sheets, the web and Notion.","Then it sends the reply to your customer."],"tags":"#n8n #EmailAutomation #AIAgent #Gmail #Automation"},
- {"rank":"05","reel_id":"1672204404456335","kw":"Law","body":["A WhatsApp assistant for your law firm.","A client messages on WhatsApp.","The AI agent handles legal research, client intake and case management.","It also checks the court calendar and tracks time and billing.","Replies go out by WhatsApp or email."],"tags":"#n8n #LawFirm #WhatsAppAutomation #LegalTech #AIAutomation"},
- {"rank":"06","reel_id":"1078426644898738","kw":"Email Agent","body":["Build your first email AI agent in n8n.","Gmail trigger starts the workflow.","The AI agent uses a Claude chat model, memory and Google Sheets.","Then it replies to the message in Gmail.","Simple setup, real use."],"tags":"#n8n #EmailAgent #Claude #AIAgent #Automation"},
- {"rank":"07","reel_id":"2227193078139160","kw":"whatsapp","body":["WhatsApp automation for your business, built in n8n.","A message comes in on WhatsApp.","The AI agent uses OpenAI, web search, Google Sheets, Notion and your calendar.","It replies on WhatsApp and sends an email.","Want to learn it? Message me for a paid one-to-one session."],"tags":"#n8n #WhatsAppAutomation #AIAgent #Automation #SmallBusiness"},
- {"rank":"11","reel_id":"1731774654573990","kw":"Booking","body":["A booking agent that talks to your customers.","A chat message comes in.","The AI agent checks availability.","It creates the booking item and tags the contact.","It can also pull the right document for the answer."],"tags":"#n8n #BookingAgent #AIAgent #Chatbot #Automation"},
- {"rank":"21","reel_id":"2145443739387236","kw":"email","body":["A customer support agent that replies 24/7.","It watches Email, Telegram, WhatsApp, Instagram and Facebook in one place.","It answers FAQs, checks order status and shares booking links.","Hard cases go to a human.","(Numbers in the video are an illustrative example.)"],"tags":"#AIAgent #CustomerSupport #n8n #Automation #SmallBusiness"}
+ {
+  "rank": "01",
+  "reel_id": "1744853310127656",
+  "kw": "MESSENGER",
+  "body": [
+   "Your Messenger inbox can run itself.",
+   "A customer messages your page.",
+   "The AI agent checks your inventory.",
+   "It saves the order to Google Sheets.",
+   "It emails you and alerts your sales team on Slack."
+  ],
+  "tags": "#n8n #AIAutomation #Messenger #Chatbot #SmallBusiness"
+ },
+ {
+  "rank": "02",
+  "reel_id": "2289054481910129",
+  "kw": "WHATSAPP",
+  "body": [
+   "Stop answering the same WhatsApp questions all day.",
+   "A customer sends a message.",
+   "The AI agent checks stock and order status.",
+   "It updates your sales sheet by itself.",
+   "You just read the result."
+  ],
+  "tags": "#n8n #WhatsAppAutomation #AIAgent #Ecommerce #Automation"
+ },
+ {
+  "rank": "03",
+  "reel_id": "1815006339499056",
+  "kw": null,
+  "body": [
+   "This is what an AI marketing system for a law firm looks like.",
+   "One orchestrator, one knowledge layer, seven departments.",
+   "Lead generation, support, content, missed call recovery, follow-up, reviews and documents.",
+   "You stay in control of what interrupts the loop."
+  ],
+  "tags": "#AIAutomation #LawFirm #Marketing #n8n #Make"
+ },
+ {
+  "rank": "04",
+  "reel_id": "1602122711655236",
+  "kw": "Email Agent",
+  "body": [
+   "Your inbox does not need you every minute.",
+   "A new email arrives in Gmail.",
+   "The AI agent reads and analyzes it.",
+   "It uses OpenAI, Sheets, the web and Notion.",
+   "Then it sends the reply to your customer."
+  ],
+  "tags": "#n8n #EmailAutomation #AIAgent #Gmail #Automation"
+ },
+ {
+  "rank": "05",
+  "reel_id": "1672204404456335",
+  "kw": "Law",
+  "body": [
+   "A WhatsApp assistant for your law firm.",
+   "A client messages on WhatsApp.",
+   "The AI agent handles legal research, client intake and case management.",
+   "It also checks the court calendar and tracks time and billing.",
+   "Replies go out by WhatsApp or email."
+  ],
+  "tags": "#n8n #LawFirm #WhatsAppAutomation #LegalTech #AIAutomation"
+ },
+ {
+  "rank": "06",
+  "reel_id": "1078426644898738",
+  "kw": "Email Agent",
+  "body": [
+   "Build your first email AI agent in n8n.",
+   "Gmail trigger starts the workflow.",
+   "The AI agent uses a Claude chat model, memory and Google Sheets.",
+   "Then it replies to the message in Gmail.",
+   "Simple setup, real use."
+  ],
+  "tags": "#n8n #EmailAgent #Claude #AIAgent #Automation"
+ },
+ {
+  "rank": "07",
+  "reel_id": "2227193078139160",
+  "kw": "whatsapp",
+  "body": [
+   "WhatsApp automation for your business, built in n8n.",
+   "A message comes in on WhatsApp.",
+   "The AI agent uses OpenAI, web search, Google Sheets, Notion and your calendar.",
+   "It replies on WhatsApp and sends an email.",
+   "Want to learn it? Message me for a paid one-to-one session."
+  ],
+  "tags": "#n8n #WhatsAppAutomation #AIAgent #Automation #SmallBusiness"
+ },
+ {
+  "rank": "11",
+  "reel_id": "1731774654573990",
+  "kw": "Booking",
+  "body": [
+   "A booking agent that talks to your customers.",
+   "A chat message comes in.",
+   "The AI agent checks availability.",
+   "It creates the booking item and tags the contact.",
+   "It can also pull the right document for the answer."
+  ],
+  "tags": "#n8n #BookingAgent #AIAgent #Chatbot #Automation"
+ },
+ {
+  "rank": "21",
+  "reel_id": "2145443739387236",
+  "kw": "email",
+  "body": [
+   "A customer support agent that replies 24/7.",
+   "It watches Email, Telegram, WhatsApp, Instagram and Facebook in one place.",
+   "It answers FAQs, checks order status and shares booking links.",
+   "Hard cases go to a human.",
+   "(Numbers in the video are an illustrative example.)"
+  ],
+  "tags": "#AIAgent #CustomerSupport #n8n #Automation #SmallBusiness"
+ },
+ {
+  "rank": "33",
+  "reel_id": "1763501784880142",
+  "kw": "Law",
+  "body": [
+   "Your law firm's WhatsApp can run itself.",
+   "A client sends a WhatsApp message.",
+   "The AI agent handles legal research and client intake.",
+   "It manages the case and books the court calendar.",
+   "Time and billing get logged automatically."
+  ],
+  "tags": "#n8n #WhatsAppAutomation #LawFirm #AIAgent #Automation"
+ },
+ {
+  "rank": "40",
+  "reel_id": "1453625123496401",
+  "kw": "SOCIAL",
+  "body": [
+   "One idea in, content published everywhere.",
+   "A new content idea lands in your calendar.",
+   "A social media agent writes the hooks and scripts.",
+   "ChatGPT, Claude, Veo 3, Kling and Seedance build the assets.",
+   "Everything is combined and published to Instagram, TikTok, YouTube and X."
+  ],
+  "tags": "#n8n #ContentAutomation #AIAgent #SocialMedia #Automation"
+ },
+ {
+  "rank": "44",
+  "reel_id": "2364544807625652",
+  "kw": "Email",
+  "body": [
+   "A real estate AI agent that never sleeps.",
+   "A new lead email comes in.",
+   "The agent analyzes the inquiry and the property listing.",
+   "It checks your property database and calendar.",
+   "Then it sends the reply and updates your CRM."
+  ],
+  "tags": "#n8n #RealEstate #AIAgent #EmailAutomation #Automation"
+ },
+ {
+  "rank": "46",
+  "reel_id": "1470711354934293",
+  "kw": "Email Agent",
+  "body": [
+   "Your email can be an AI agent.",
+   "An email arrives and the agent reads it.",
+   "It picks the right tools: HubSpot, Docs and Sheets.",
+   "Switch the tools and the same agent handles Shopify orders.",
+   "One agent, many workflows."
+  ],
+  "tags": "#n8n #AIAgent #EmailAutomation #Automation #HubSpot"
+ },
+ {
+  "rank": "53",
+  "reel_id": "1649425543096513",
+  "kw": "WhatsApp",
+  "body": [
+   "A WhatsApp support agent for your US business.",
+   "A customer asks a question on WhatsApp.",
+   "The agent checks your FAQs, order lookup and customer memory.",
+   "It hands off to a human when needed.",
+   "Every conversation is logged to your CRM."
+  ],
+  "tags": "#n8n #WhatsAppAutomation #CustomerSupport #AIAgent #Automation"
+ },
+ {
+  "rank": "57",
+  "reel_id": "2729935347441821",
+  "kw": "Law",
+  "body": [
+   "Six law firm workflows you can automate.",
+   "Client onboarding.",
+   "Billing and invoicing.",
+   "Employee onboarding and document translation.",
+   "Compliance reminders and client feedback collection."
+  ],
+  "tags": "#n8n #LawFirm #LegalTech #AIAutomation #Workflow"
+ },
+ {
+  "rank": "60",
+  "reel_id": "2048162642543702",
+  "kw": "WhatsApp",
+  "body": [
+   "A WhatsApp AI agent for a skin care business.",
+   "A customer asks about a product.",
+   "The agent shares product info and books a consult.",
+   "It updates your client CRM.",
+   "It sends reminders so nobody forgets."
+  ],
+  "tags": "#n8n #WhatsAppAutomation #SkinCare #AIAgent #Automation"
+ },
+ {
+  "rank": "66",
+  "reel_id": "28898328863128212",
+  "kw": "MESSENGER",
+  "body": [
+   "Your Messenger inbox can run itself.",
+   "A customer messages your page.",
+   "The AI agent checks your inventory.",
+   "It saves the order to Google Sheets.",
+   "It emails you and alerts your sales team on Slack."
+  ],
+  "tags": "#n8n #AIAutomation #Messenger #Chatbot #SmallBusiness"
+ },
+ {
+  "rank": "68",
+  "reel_id": "1514589196880908",
+  "kw": "Make 5",
+  "body": [
+   "5 automations in high demand in the USA.",
+   "Social media posting.",
+   "Cold email outreach.",
+   "A website chatbot.",
+   "Instagram carousels and Facebook comment replies."
+  ],
+  "tags": "#MakeAutomation #AIAutomation #Automation #SmallBusiness #AIAgent"
+ },
+ {
+  "rank": "74",
+  "reel_id": "1864630154691246",
+  "kw": "fitness",
+  "body": [
+   "The sales funnel behind an online fitness coach.",
+   "A Facebook reel ad brings the lead.",
+   "A lead form and a chatbot qualify them.",
+   "AI sorts the lead into your CRM and sends a free guide.",
+   "Interested leads get a booking link and become paying clients."
+  ],
+  "tags": "#n8n #SalesFunnel #FitnessCoach #AIAgent #Automation"
+ }
 ]
