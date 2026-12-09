@@ -2,3 +2,4 @@ rank,reel_id,file,duration_s,notes
 26,1189718676710491,reel-26-facebook-comment-automation.mp4,32.90,"FLAGS: no placeholder brand tiles; report/result panels are SAMPLE text; CTA keyword per manifest is comment; sfx synthesized (pops/ticks/swishes)"
 36,2701929836867558,reel-36-website-chatbot-agent.mp4,29.70,"FLAGS: Calendly + CRM placeholder text tiles (no supplied logo); report/result panels are SAMPLE text; sfx synthesized"
 43,1757198468781966,reel-43-facebook-posting-system-n8n.mp4,29.29,"FLAGS: n8n + Gemini + Nano Banana placeholder text tiles; two-line CTA keyword; report/result panels are SAMPLE text; sfx synthesized"
+47,1301014501820862,reel-47-n8n-booking-chatbot.mp4,24.85,"FLAGS: n8n + Calendar placeholder text tiles; caption shows spoken Na10 for n8n; report/result panels are SAMPLE text; sfx synthesized"
