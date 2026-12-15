@@ -7,6 +7,7 @@ Where it lives
 - Project folder: /mnt/project-files/sfx/<category>/<name>.wav
 - GitHub: engralmaruf/image, folder sfx/ (same layout)
 - manifest.csv: file, category, seconds, suggested use, prompt, source, license
+- Listen page: https://claude.ai/artifact/H1CwYLzr8eSEuEeShrPgtZ
 - Example mixer: reels-ig/skincare-social-media/audio/mix_sfx.py (places effects on events.json times)
 
 How to pick (9:16 white flow-map reels)
@@ -18,6 +19,8 @@ How to pick (9:16 white flow-map reels)
 - End of CTA ("I'll send it to you"): success/checkmark_confirm.
 - Keep effects 12 to 20 dB under the voice; master the final mix to about -14 LUFS, peak -1 dB.
 
-Not every effect made in ElevenLabs is here yet: the rest of the 49 (notify, typing, camera,
-swipe, riser, cash, glitch, tech and more) are still in Maruf's ElevenLabs flow and can be added
-the same way. Do not generate new ones without Maruf's OK (it spends his credits).
+All 49 effects are here (13 categories). Do not generate new ones without Maruf's OK
+(it spends his ElevenLabs credits). ElevenLabs flow id with the originals: If1EDfIolUWOUQZ4XRx8.
+More picks: notify/message_ping for a lead or DM arriving, cash/coin_collect for a sale or price,
+tech/data_transfer under moving dotted lines, glitch/data_stutter for the "problem" beat,
+riser/tension_riser into the hook, typing/mechanical_burst when a prompt is typed.
